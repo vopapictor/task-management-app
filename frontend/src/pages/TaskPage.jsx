@@ -12,7 +12,6 @@ async function get_tasks(url){
             })
             let task_array= await response.json()
             let tasks= task_array.tasks
-            console.log(tasks)
             return tasks
         }
 async function post_task(url,name,description){
@@ -87,8 +86,7 @@ function TaskPage(){
                         if(finished)
                              setFinished(false)
                         else  setFinished(true)
-                        console.log(e.target.checked)
-                        await update_task(`http://127.0.0.1:8000/tasks${props.id}`,props.name,props.description,e.target.checked)
+                        await update_task(`http://127.0.0.1:8000/tasks/${props.id}`,props.name,props.description,e.target.checked)
                     }}></input>
                     <button className="delete-button button-general px-2 py-4 mr-4" onClick={()=>{
                         console.log(props.key)

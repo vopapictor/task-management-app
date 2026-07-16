@@ -4,9 +4,6 @@ import Login from './pages/Login'
 import Signup from './pages/Signup'
 import TaskPage from './pages/TaskPage'
 import UserSettings from './pages/UserSettings'
-import Home from './pages/Home'
-
-
 function App() {
   const [error,setError]=useState(false)
   //if(sessionStorage.getItem("error"))
