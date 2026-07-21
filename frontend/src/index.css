@@ -1,0 +1,40 @@
+@import "tailwindcss";
+body{
+    display: flex;
+    justify-content: center;
+    font-family: "Roboto",sans-serif;
+    background-color:#2b3147
+}
+input{
+    @apply border-2  border-black focus:ring-2 rounded-md focus:ring-blue-500 bg-[#444d82] text-[#f7fafc] pl-2.5 mb-1.5 text-[15px]
+}
+
+@layer components{
+    .container{
+        @apply flex flex-col bg-linear-to-b from-[#343b57] to-[#232738] w-full rounded-2xl p-10 m-10  shadow-2xl
+    }
+    .title{
+         @apply font-bold text-4xl text-[#f7fafc]
+    }
+    .text{
+        @apply font-bold text-[25px] text-[#ecf1f8]
+    }
+    .text2{
+        @apply text-[20px] text-[#dcdfe2] font-medium
+    }
+    .button-general{
+        @apply hover:scale-95 transition-all duration-100 text-center  hover:cursor-pointer text-[#f7fafc]
+    }
+    .button{
+        @apply bg-linear-to-br from-[#56508f] to-[#413c6b] hover:bg-[#3a4eb5] active:bg-[#3345a1] mb-2  rounded-[10px] text-[20px]
+    }
+    .delete-button{
+        @apply bg-linear-to-br from-red-500 to-rose-600 mb-2 rounded-[10px] text-[20px]
+    }
+    #user_data{
+        @apply hover:scale-95 transition-all duration-100 text-center  hover:cursor-pointer text-[#f7fafc] bg-linear-to-br from-[#56508f] to-[#413c6b] hover:bg-[#3a4eb5] active:bg-[#3345a1] mb-2  rounded-[10px] text-[20px]
+    }
+    .nav_link{
+        @apply hover:scale-95 transition-all duration-100 text-center hover:text-[#e0baff]  hover:cursor-pointer text-[#f7fafc]
+    }
+}
